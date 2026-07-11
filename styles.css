@@ -1,4 +1,4 @@
-/* Words to PDF — support & privacy site
+/* Words to PDF: support & privacy site
    Aesthetic: warm editorial type-specimen. Cream paper, ink, terracotta.
    Theme-aware via light-dark(); no build step; self-hostable on GitHub Pages. */
 
@@ -139,7 +139,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 500; line-height: 1.04; m
 .btn-ghost { color: var(--ink); border-color: var(--line); }
 .btn-ghost:hover { color: var(--ink); border-color: var(--accent); background: var(--line-soft); }
 
-/* hero specimen cluster — little "output pages" the app produces */
+/* hero specimen cluster: little "output pages" the app produces */
 .cluster { position: relative; min-height: 19rem; display: grid; place-items: center; }
 
 .sheet {
@@ -185,7 +185,7 @@ section { padding-block: clamp(2.5rem, 6vw, 4.5rem); }
 .section-head p { color: var(--ink-soft); margin: 0.6rem 0 0; }
 .rule { border: 0; border-top: 1px solid var(--line); margin: 0; }
 
-/* steps — numbered, not boxed */
+/* steps: numbered, not boxed */
 .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(1.25rem, 3vw, 2.5rem); counter-reset: step; }
 .step { position: relative; padding-top: 2.8rem; }
 .step::before {
@@ -197,7 +197,7 @@ section { padding-block: clamp(2.5rem, 6vw, 4.5rem); }
 .step h3 { font-size: 1.18rem; margin-bottom: 0.35rem; }
 .step p { margin: 0; color: var(--ink-soft); font-size: 0.97rem; }
 
-/* faq — native disclosure, no JS */
+/* faq: native disclosure, no JS */
 .faq { max-width: var(--measure); }
 .faq details { border-top: 1px solid var(--line); }
 .faq details:last-of-type { border-bottom: 1px solid var(--line); }
